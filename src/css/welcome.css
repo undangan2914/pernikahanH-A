@@ -6,14 +6,14 @@
     justify-content: center;
     flex-direction: column;
     text-align: center;
-    background-color: #212529;
+    background-color: #3f4b55;
     position: fixed;
     top: 0;
     left: 0;
     right: 0;
     bottom: 0;
     z-index: 99;
-    color: #fff;
+    color: #f8faf9;
     transition: all 2s ease-in;
     opacity: 0;
     transform: translateY(-100%);
@@ -49,7 +49,7 @@
     border-radius: 50%;
     object-fit: cover;
     box-shadow: var(--shadow-md);
-    border: 2px solid #fff;
+    border: 2px solid #8d7404;
 }
 
 .welcome figure figcaption {

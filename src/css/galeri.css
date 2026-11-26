@@ -60,14 +60,14 @@
 .galeri .container ul li {
     width: 1.8rem;
     height: 0.25rem;
-    background-color: rgba(255, 255, 255, 0.5);
+    background-color: rgba(231, 230, 230, 0.644);
     border-radius: 1px;
     list-style-type: none;
     cursor: pointer;
 }
 
 .galeri .container ul li:hover, .galeri .container ul li.active {
-    background-color: #fff;
+    background-color: #e9e6e6;
 }
 
 .galeri .container button:nth-of-type(1),
@@ -128,7 +128,7 @@
 }
 
 .galeri div:nth-of-type(2) > div {
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1), 0 -1px 1px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 8px rgba(241, 8, 8, 0.1), 0 -1px 1px rgba(0, 0, 0, 0.1);
     border-radius: 20px;
     padding: 2rem;
     margin-top: 1rem;

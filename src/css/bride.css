@@ -61,7 +61,7 @@
 
 .bride i, .hadist i, .time a + p + i, .galeri > i {
     font-size: 3rem;
-    color: #908d8d;
+    color: #1f1e1e;
     position: absolute;
     z-index: 10;
     animation: upAndDown 3s infinite;

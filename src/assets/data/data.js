@@ -6,7 +6,7 @@ export const data = {
             child: 'Putra ke 1',
             father: 'Muji Raharjo',
             mother: 'Arminah',
-            image: './src/assets/images/cowo.jpeg'
+            image: './src/assets/images/cwo.jpeg'
         },
         P: {
             id: 2,
@@ -15,10 +15,10 @@ export const data = {
             child: 'Putri ke 2',
             father: 'Karsono',
             mother: 'Suwinah ',
-            image: './src/assets/images/cewe.jpeg'
+            image: './src/assets/images/cwe.jpeg'
         },
 
-        couple: './src/assets/images/cover.jpg'
+        couple: './src/assets/images/cover.jpeg'
     },
 
     time: {
