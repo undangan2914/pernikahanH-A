@@ -88,7 +88,7 @@ export const data = {
         },
     ],
 
-    audio: './src/assets/audio/wedding.mp3',
+    audio: './src/assets/audio/sinarengan.mp3',
 
     api: 'https://script.google.com/macros/s/AKfycbxduhb1Xu1yEgjbBtNbVjW8uQYTN5_oT3O2apF2_mYQpep0KZXfdHrIBmHVPi5dv4Jl/exec',
 
