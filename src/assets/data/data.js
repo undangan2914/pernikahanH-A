@@ -14,7 +14,7 @@ export const data = {
             nickname: 'Asri',
             child: 'Putri ke 2',
             father: 'Karsono',
-            mother: 'Suwiyah',
+            mother: 'Suwinah ',
             image: './src/assets/images/cewe.jpeg'
         },
 
