@@ -42,7 +42,7 @@ export const data = {
                 finish: 'Selesai'
             }
         },
-        address: 'parungkamal RT05/RW08 kec.lumbir kab.banyumas'
+        address: 'Parungkamal RT05/RW08 Kec. Lumbir Kab. Banyumas'
     },
 
     link: {
