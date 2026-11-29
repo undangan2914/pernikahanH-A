@@ -70,7 +70,16 @@ export const data = {
         {
             id: 5,
             image: './src/assets/images/5.jpeg'
+        },
+        {
+            id: 6,
+            image: './src/assets/images/6.jpeg'
+        },
+        {
+            id: 7,
+            image: './src/assets/images/7.jpeg'
         }
+        
     ],
 
     bank: [
